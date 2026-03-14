@@ -1,0 +1,61 @@
+INFO     [browser_use] BrowserUse logging setup complete with level info
+INFO     [root] Anonymized telemetry enabled. See https://docs.browser-use.com/development/telemetry for more information.
+WARNING  [werkzeug] Werkzeug appears to be used in a production deployment. Consider switching to a production web server instead.
+ * Serving Flask app 'search_api'
+ * Debug mode: off
+INFO     [werkzeug] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://192.168.9.163:8888
+INFO     [werkzeug] [33mPress CTRL+C to quit[0m
+INFO     [werkzeug] 127.0.0.1 - - [14/Mar/2026 09:55:27] "GET /socket.io/?EIO=4&transport=polling&t=z1dwkq89 HTTP/1.1" 200 -
+INFO     [werkzeug] 127.0.0.1 - - [14/Mar/2026 09:55:28] "POST /socket.io/?EIO=4&transport=polling&t=z1ert1jk&sid=l3IPB152k0Ay8pELAAAA HTTP/1.1" 200 -
+INFO     [werkzeug] 127.0.0.1 - - [14/Mar/2026 09:55:28] "GET /socket.io/?EIO=4&transport=polling&t=z1ervgyf&sid=l3IPB152k0Ay8pELAAAA HTTP/1.1" 200 -
+INFO     [browser] Loaded 66 cookies from /home/manav/synapsesetup/synapse-ai-chat/browser_cookies.json
+ERROR    [__main__] Loop err: 
+ERROR    [__main__] Loop err: 
+ERROR    [__main__] Loop err: 
+ERROR    [__main__] Loop err: 
+ERROR    [__main__] Loop err: 
+INFO     [__main__] AI: CLICK: [11]
+INFO     [__main__] AI: CLICK: https://www.indiaistore.com/iphone-17-pro-max
+INFO     [__main__] AI: CLICK: https://www.indiaistore.com/iphone-17-pro-max
+INFO     [__main__] AI: CLICK: https://www.indiaistore.com/iphone-17-pro-max
+INFO     [__main__] AI: CLICK: https://www.indiaistore.com/iphone-17-pro-max
+INFO     [__main__] AI: CLICK: https://www.indiaistore.com/iphone-17-pro-max
+INFO     [__main__] AI: CLICK: https://www.indiaistore.com/iphone-17-pro-max
+INFO     [__main__] AI: CLICK: https://www.indiaistore.com/iphone-17-pro-max
+INFO     [__main__] AI: CLICK: https://www.indiaistore.com/iphone-17-pro-max
+INFO     [__main__] AI: CLICK: https://www.indiaistore.com/iphone-17-pro-max
+INFO     [browser] Loaded 65 cookies from /home/manav/synapsesetup/synapse-ai-chat/browser_cookies.json
+INFO     [__main__] AI: CLICK: [1]
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [__main__] AI: TYPE: [id] iphone 17 pro max 256gb
+INFO     [browser] Loaded 66 cookies from /home/manav/synapsesetup/synapse-ai-chat/browser_cookies.json
+ERROR    [__main__] Loop err: 
+ERROR    [__main__] Loop err: 
+INFO     [__main__] AI: CLICK: [1]
+INFO     [__main__] AI: CLICK: B0DXR1WNKD
+INFO     [__main__] AI: CLICK: B0DXR1WNKD
+INFO     [__main__] AI: CLICK: B0DXR1WNKD
+INFO     [__main__] AI: CLICK: B0DXR1WNKD
+INFO     [__main__] AI: CLICK: B0DXR1WNKD
+INFO     [__main__] AI: CLICK: B0DXR1WNKD
+INFO     [__main__] AI: CLICK: B0DXR1WNKD
+INFO     [__main__] AI: CLICK: B0DXR1WNKD
+INFO     [__main__] AI: CLICK: B0DXR1WNKD
+INFO     [__main__] AI: CLICK: B0DXR1WNKD
+INFO     [__main__] AI: CLICK: B0DXR1WNKD
+INFO     [__main__] AI: CLICK: B0DXR1WNKD

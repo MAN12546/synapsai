@@ -1,0 +1,134 @@
+ * Serving Flask app 'search_api'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://192.168.9.163:8888
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+ERROR:root:Error generating search queries: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused"))
+INFO:root:Searching for: 'who is the ceo of nvidia' (limit=None)
+INFO:ddgs.ddgs:Error in engine grokipedia: DDGSException("ConnectError: ConnectError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=who%20is%20the%20ceo%20of%20nvidia)', 'https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=who%20is%20the%20ceo%20of%20nvidia')")
+INFO:primp:response: https://search.yahoo.com/search;_ylt=cLloaWBN432PgO1LHGKk-h5W;_ylu=gQB_alaYW27pg7ppqEi0vRUDHsWLg2WhJ4tfkOJvsKKS-kg?p=who+is+the+ceo+of+nvidia 200
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=who+is+the+ceo+of+nvidia&limit=1 200
+INFO:primp:response: https://www.google.com/search?q=who+is+the+ceo+of+nvidia&filter=1&start=0&hl=wt-WT&lr=lang_wt&cr=countryWT 200
+INFO:root:Aggregated 10 unique results for 'who is the ceo of nvidia' from 1 queries.
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 17:01:01] "GET /search?q=who+is+the+ceo+of+nvidia HTTP/1.1" 200 -
+ * Serving Flask app 'search_api'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://192.168.9.163:8888
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+ERROR:root:Error generating search queries: HTTPConnectionPool(host='127.0.0.1', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='127.0.0.1', port=11434): Failed to establish a new connection: [Errno 111] Connection refused"))
+INFO:root:Searching for: 'who is the ceo of nvidia' (limit=None)
+INFO:ddgs.ddgs:Error in engine grokipedia: DDGSException("ConnectError: ConnectError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=who%20is%20the%20ceo%20of%20nvidia)', 'https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=who%20is%20the%20ceo%20of%20nvidia')")
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=who+is+the+ceo+of+nvidia&limit=1 200
+INFO:primp:response: https://yandex.com/search/site/?text=who+is+the+ceo+of+nvidia&web=1&searchid=8588775 200
+INFO:root:Aggregated 10 unique results for 'who is the ceo of nvidia' from 1 queries.
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 17:01:39] "GET /search?q=who+is+the+ceo+of+nvidia HTTP/1.1" 200 -
+ * Serving Flask app 'search_api'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://192.168.9.163:8888
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+ERROR:root:Error generating search queries: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+INFO:root:Searching for: 'ping' (limit=None)
+INFO:ddgs.ddgs:Error in engine grokipedia: DDGSException("ConnectError: ConnectError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=ping)', 'https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=ping')")
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=ping&limit=1 200
+INFO:primp:response: https://yandex.com/search/site/?text=ping&web=1&searchid=6494862 200
+INFO:root:Aggregated 10 unique results for 'ping' from 1 queries.
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 17:04:25] "GET /search?q=ping HTTP/1.1" 200 -
+INFO:root:Searching for: 'who is the ceo of nvidia' (limit=None)
+INFO:ddgs.ddgs:Error in engine grokipedia: DDGSException("ConnectError: ConnectError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=who%20is%20the%20ceo%20of%20nvidia)', 'https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=who%20is%20the%20ceo%20of%20nvidia')")
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=who+is+the+ceo+of+nvidia&limit=1 200
+INFO:primp:response: https://www.mojeek.com/search?q=who+is+the+ceo+of+nvidia 200
+INFO:root:Aggregated 10 unique results for 'who is the ceo of nvidia' from 1 queries.
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 17:04:43] "GET /search?q=who+is+the+ceo+of+nvidia HTTP/1.1" 200 -
+ERROR:root:Error generating search queries: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=60)
+INFO:root:Searching for: 'apple' (limit=None)
+INFO:ddgs.ddgs:Error in engine grokipedia: DDGSException("ConnectError: ConnectError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=apple)', 'https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=apple')")
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=apple&limit=1 200
+INFO:primp:response: https://search.brave.com/search?q=apple&source=web 200
+INFO:root:Aggregated 10 unique results for 'apple' from 1 queries.
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 17:05:58] "GET /search?q=apple HTTP/1.1" 200 -
+ * Serving Flask app 'search_api'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://192.168.9.163:8888
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:root:Expanding query: 'who is the ceo of nvidia'...
+INFO:root:Generated 1 queries for 'who is the ceo of nvidia': ['']
+INFO:root:Searching for: '' (limit=None)
+ERROR:root:Error during DDGS search: query is mandatory.
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 17:07:51] "[35m[1mGET /search?q=who+is+the+ceo+of+nvidia HTTP/1.1[0m" 500 -
+ * Serving Flask app 'search_api'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://192.168.9.163:8888
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:root:Expanding query: 'who is the ceo of nvidia'...
+ERROR:root:Error generating search queries: HTTPConnectionPool(host='127.0.0.1', port=11434): Read timed out. (read timeout=120)
+INFO:root:Searching for: 'who is the ceo of nvidia' (limit=None)
+INFO:ddgs.ddgs:Error in engine grokipedia: DDGSException("ConnectError: ConnectError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=who%20is%20the%20ceo%20of%20nvidia)', 'https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=who%20is%20the%20ceo%20of%20nvidia')")
+INFO:primp:response: https://search.yahoo.com/search;_ylt=wC5HmGn7EP92QUfeOxH5Fd3n;_ylu=8F6AsRS8Sx_N8EoBQgzXZvwijtZcKTgu4lir63X8PEVAoMQ?p=who+is+the+ceo+of+nvidia 200
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=who+is+the+ceo+of+nvidia&limit=1 200
+INFO:primp:response: https://search.brave.com/search?q=who+is+the+ceo+of+nvidia&source=web 200
+INFO:root:Aggregated 10 unique results for 'who is the ceo of nvidia' from 1 queries.
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 17:10:23] "GET /search?q=who+is+the+ceo+of+nvidia HTTP/1.1" 200 -
+ * Serving Flask app 'search_api'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://192.168.9.163:8888
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:root:Expanding query: 'who is the ceo of nvidia'...
+INFO:root:Ollama raw response: {"Nvidia CEO biography and background information,":"", "latest Nvidia products announcement,":""}
+INFO:root:Searching for: 'who is the ceo of nvidia' (limit=None)
+INFO:ddgs.ddgs:Error in engine grokipedia: DDGSException("ConnectError: ConnectError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=who%20is%20the%20ceo%20of%20nvidia)', 'https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=who%20is%20the%20ceo%20of%20nvidia')")
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=who+is+the+ceo+of+nvidia&limit=1 200
+INFO:primp:response: https://www.google.com/search?q=who+is+the+ceo+of+nvidia&filter=1&start=0&hl=wt-WT&lr=lang_wt&cr=countryWT 200
+INFO:root:Aggregated 10 unique results for 'who is the ceo of nvidia' from 1 queries.
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 17:12:21] "GET /search?q=who+is+the+ceo+of+nvidia HTTP/1.1" 200 -
+ * Serving Flask app 'search_api'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://192.168.9.163:8888
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:root:Expanding query: 'latest breaking news today'...
+INFO:root:Ollama raw response: {"queries": ["Breaking news today"], "queries": ["Today's top stories"], "queries": ["Latest world headlines"], "queries": ["Headlines for today"]}
+INFO:root:Generated 1 queries for 'latest breaking news today': ["['Headlines for today']"]
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=%5B%27Headlines+for+today%27%5D&limit=1 200
+INFO:primp:response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=%5B%27Headlines%20for%20today%27%5D 200
+INFO:primp:response: https://www.mojeek.com/search?q=%5B%27Headlines+for+today%27%5D 200
+INFO:primp:response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=latest%20breaking%20news%20today%202026 200
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=latest+breaking+news+today+2026&limit=1 200
+INFO:primp:response: https://www.google.com/search?q=latest+breaking+news+today+2026&filter=1&start=0&hl=en-US&lr=lang_en&cr=countryUS&tbs=qdr%3Aw 200
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 17:49:27] "GET /search?q=latest+breaking+news+today HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 17:50:58] "GET /health HTTP/1.1" 200 -
+INFO:root:Expanding query: 'who is the CEO of Nvidia'...
+INFO:root:Ollama raw response: {"Nvidia CEO biography, recent leadership changes, accomplishments and role in tech industry.":"", "Jensen Huang career highlights, achievements, and impact on Nvidia's success.":"", "Latest developments in Nvidia under Jensen Huang's leadership, innovations and milestones.":""}
+INFO:primp:response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=who%20is%20the%20CEO%20of%20Nvidia 200
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=who+is+the+CEO+of+Nvidia&limit=1 200
+INFO:primp:response: https://www.google.com/search?q=who+is+the+CEO+of+Nvidia&filter=1&start=0&hl=en-US&lr=lang_en&cr=countryUS 200
+INFO:primp:response: https://search.brave.com/search?q=who+is+the+CEO+of+Nvidia&source=web 200
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 17:51:15] "GET /search?q=who+is+the+CEO+of+Nvidia&format=json&categories=general HTTP/1.1" 200 -
+INFO:root:Expanding query: 'latest Nvidia RTX 5090 news today'...
+INFO:root:Ollama raw response: {"latest Nvidia RTX 5090 news today, NVIDIA RTX 5090 launch timing, RTX 5090 pricing strategy, RTX 5090 customer reviews and feedback, RTX 5090 tech specifications comparison with previous models.":[[ "latest Nvidia RTX 5090 news today", "NVIDIA RTX 5090 launch timing announcement", "RTX 5090 pricing strategy analysis", "RTX 5090 customer reviews and feedback", "RTX 5090 tech specifications comparison with previous models" ]]}
+INFO:root:Generated 1 queries for 'latest Nvidia RTX 5090 news today': ["[['latest Nvidia RTX 5090 news today', 'NVIDIA RTX 5090 launch timing announcement', 'RTX 5090 pricing strategy analysis', 'RTX 5090 customer reviews and feedback', 'RTX 5090 tech specifications comparison with previous models']]"]
+INFO:primp:response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=latest%20Nvidia%20RTX%205090%20news%20today%202026 200
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=latest+Nvidia+RTX+5090+news+today+2026&limit=1 200
+INFO:primp:response: https://www.google.com/search?q=latest+Nvidia+RTX+5090+news+today+2026&filter=1&start=0&hl=en-US&lr=lang_en&cr=countryUS&tbs=qdr%3Aw 200
+INFO:primp:response: https://en.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=%5B%5B%27latest%20Nvidia%20RTX%205090%20news%20today%27%2C%20%27NVIDIA%20RTX%205090%20launch%20timing%20announcement%27%2C%20%27RTX%205090%20pricing%20strategy%20analysis%27%2C%20%27RTX%205090%20customer%20reviews%20and%20feedback%27%2C%20%27RTX%205090%20tech%20specifications%20comparison%20with%20previous%20models%27%5D%5D 200
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=%5B%5B%27latest+Nvidia+RTX+5090+news+today%27%2C+%27NVIDIA+RTX+5090+launch+timing+announcement%27%2C+%27RTX+5090+pricing+strategy+analysis%27%2C+%27RTX+5090+customer+reviews+and+feedback%27%2C+%27RTX+5090+tech+specifications+comparison+with+previous+models%27%5D%5D&limit=1 200
+INFO:primp:response: https://www.google.com/search?q=%5B%5B%27latest+Nvidia+RTX+5090+news+today%27%2C+%27NVIDIA+RTX+5090+launch+timing+announcement%27%2C+%27RTX+5090+pricing+strategy+analysis%27%2C+%27RTX+5090+customer+reviews+and+feedback%27%2C+%27RTX+5090+tech+specifications+comparison+with+previous+models%27%5D%5D&filter=1&start=0&hl=en-US&lr=lang_en&cr=countryUS&tbs=qdr%3Aw 200
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 17:54:32] "GET /search?q=latest+Nvidia+RTX+5090+news+today HTTP/1.1" 200 -

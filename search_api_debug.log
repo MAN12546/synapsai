@@ -1,0 +1,18 @@
+ * Serving Flask app 'search_api'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8888
+ * Running on http://192.168.9.163:8888
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+ERROR:root:Error generating search queries: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/chat (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [Errno 111] Connection refused"))
+INFO:root:Searching for: 'what is the latest llama model' (limit=None)
+INFO:ddgs.ddgs:Error in engine grokipedia: DDGSException("ConnectError: ConnectError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=what%20is%20the%20latest%20llama%20model)', 'https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=what%20is%20the%20latest%20llama%20model')")
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=what+is+the+latest+llama+model&limit=1 200
+INFO:primp:response: https://www.mojeek.com/search?q=what+is+the+latest+llama+model 200
+INFO:root:Searching for: 'what is the latest llama model 2026' (limit=None)
+INFO:ddgs.ddgs:Error in engine grokipedia: DDGSException("ConnectError: ConnectError('error sending request for url (https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=what%20is%20the%20latest%20llama%20model%202026)', 'https://wt.wikipedia.org/w/api.php?action=opensearch&profile=fuzzy&limit=1&search=what%20is%20the%20latest%20llama%20model%202026')")
+INFO:primp:response: https://grokipedia.com/api/typeahead?query=what+is+the+latest+llama+model+2026&limit=1 200
+INFO:primp:response: https://html.duckduckgo.com/html/ 200
+INFO:root:Aggregated 15 unique results for 'what is the latest llama model' from 2 queries.
+INFO:werkzeug:127.0.0.1 - - [10/Mar/2026 16:58:39] "GET /search?q=what+is+the+latest+llama+model HTTP/1.1" 200 -

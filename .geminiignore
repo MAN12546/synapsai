@@ -1,0 +1,9 @@
+.env
+.env.*
+*.key
+*.pem
+*.secret
+passwords.txt
+secrets/
+node_modules/
+.ssh/
